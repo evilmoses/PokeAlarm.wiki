@@ -14,6 +14,22 @@ If you want to use it, just add <cpiv> to your alarm. It is in this format:
 
 **IV: <iv> CP: <cp> \n <quick_move> / <charge_move> + \n Att: <atk> Def: <def> Sta: <sta> \n**
 
+My alarm.json looks like this:
+
+"pokemon":{
+	"username":"ScanBot",
+	"webhook_url":"https://discordapp.com/api/webhooks/xxxxxxx",
+	"title":"(<geofence>) <pkmn> <form> <gender>",
+	"body":"<cpiv>Available until <24h_time> (<time_left>)",
+	"url":"<gmaps>",
+	"map": { 
+		"enabled":"True",
+		"width":"300",
+		"height":"200",
+		"maptype":"roadmap",
+		"zoom": "15"
+		}
+
 **Monocle Egg Fix**
 
 Standard PA checks for the in the webhook for the eggs for the time the raid begins. In Monkeys fork of Monocle that I use (https://github.com/MonkeyTedBaker/Monocle), the raid_begin field indicates when the egg spawned. The field needed for the actual raid begin time is raid_battle. This fork has been changed to reflect that.
