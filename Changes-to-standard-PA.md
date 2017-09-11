@@ -13,10 +13,11 @@ I created a new dts called <cpiv> that lists all the stats in one string, to rep
 
 If you want to use it, just add <cpiv> to your alarm. It is in this format:
 
-**IV: <iv> CP: <cp> \n <quick_move> / <charge_move> + \n Att: <atk> Def: <def> Sta: <sta> \n**
+`IV: <iv> CP: <cp> \n <quick_move> / <charge_move> + \n Att: <atk> Def: <def> Sta: <sta> \n`
 
 My alarm.json looks like this:
 
+```
 "pokemon":{
 	"username":"ScanBot",
 	"webhook_url":"https://discordapp.com/api/webhooks/xxxxxxx",
@@ -30,6 +31,7 @@ My alarm.json looks like this:
 		"maptype":"roadmap",
 		"zoom": "15"
 		}
+```
 
 **Monocle Egg Fix**
 
