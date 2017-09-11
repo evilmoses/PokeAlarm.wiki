@@ -2,7 +2,8 @@
 
 I was sick of getting notifications with ? for all the encounter stats. I use PGScout and when that was playing up, posts would come through with no encounter stats, and would look like this:
 
-```(Camberley) Lapras ♀
+```
+(Camberley) Lapras ♀
 IV: ?% CP: ?
 ? / ?
 Att: ? Def: ? Sta: ?
