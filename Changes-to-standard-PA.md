@@ -6,7 +6,8 @@ I was sick of getting notifications with ? for all the encounter stats. I use PG
 IV: ?% CP: ?
 ? / ?
 Att: ? Def: ? Sta: ?
-Available until 16:32:31 (21m 30s)```
+Available until 16:32:31 (21m 30s)
+```
 
 I created a new dts called <cpiv> that lists all the stats in one string, to replicate the three lines above in the middle.
 
