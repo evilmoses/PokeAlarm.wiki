@@ -2,11 +2,11 @@
 
 I was sick of getting notifications with ? for all the encounter stats. I use PGScout and when that was playing up, posts would come through with no encounter stats, and would look like this:
 
-`(Camberley) Lapras ♀`
-`IV: ?% CP: ?`
-`? / ?`
-`Att: ? Def: ? Sta: ?`
-`Available until 16:32:31 (21m 30s)`
+```(Camberley) Lapras ♀
+IV: ?% CP: ?
+? / ?
+Att: ? Def: ? Sta: ?
+Available until 16:32:31 (21m 30s)```
 
 I created a new dts called <cpiv> that lists all the stats in one string, to replicate the three lines above in the middle.
 
