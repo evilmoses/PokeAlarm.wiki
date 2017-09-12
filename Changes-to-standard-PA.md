@@ -34,10 +34,6 @@ My alarm.json looks like this:
 		}
 ```
 
-**Monocle Egg Fix**
-
-Standard PA checks for the in the webhook for the eggs for the time the raid begins. In Monkeys fork of Monocle that I use (https://github.com/MonkeyTedBaker/Monocle), the raid_begin field indicates when the egg spawned. The field needed for the actual raid begin time is raid_battle. This fork has been changed to reflect that.
-
 **Gym names & team names**
 
 The egg and raid notifications can have the gym name or the team name by adding these dts:
