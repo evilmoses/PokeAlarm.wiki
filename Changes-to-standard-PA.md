@@ -43,7 +43,7 @@ Standard PA checks for the in the webhook for the eggs for the time the raid beg
 The egg and raid notifications can have the gym name or the team name by adding these dts:
 
 ```
-<name>
+<gym_name>
 <team>
 ```
 
