@@ -1,57 +1,8 @@
-**Stats DTS**
+# Differences between Stock PA3.5 and this fork:
 
-I was sick of getting notifications with ? for all the encounter stats. I use PGScout and when that was playing up, posts would come through with no encounter stats, and would look like this:
-
-```
-(Camberley) Lapras ♀
-IV: ?% CP: ?
-? / ?
-Att: ? Def: ? Sta: ?
-Available until 16:32:31 (21m 30s)
-```
-
-I created a new dts called <cpiv> that lists all the stats in one string, to replicate the three lines above in the middle.
-
-If you want to use it, just add <cpiv> to your alarm. It is in this format:
-
-`IV: <iv> CP: <cp> \n <quick_move> / <charge_move> + \n Att: <atk> Def: <def> Sta: <sta> \n`
-
-My alarm.json looks like this:
-
-```
-"pokemon":{
-	"username":"ScanBot",
-	"webhook_url":"https://discordapp.com/api/webhooks/xxxxxxx",
-	"title":"(<geofence>) <pkmn> <form> <gender>",
-	"body":"<cpiv>Available until <24h_time> (<time_left>)",
-	"url":"<gmaps>",
-	"map": { 
-		"enabled":"True",
-		"width":"300",
-		"height":"200",
-		"maptype":"roadmap",
-		"zoom": "15"
-		}
-```
-
-**Gym names & team names**
-
-The egg and raid notifications can have the gym name or the team name by adding these dts:
-
-```
-<gym_name>
-<team>
-```
-
-Ensure that your scanner is sending the data in these field names also.
-
-**Unown Form**
-
-The Unown from is working here as long as your scanner sends the data to the webhook in this field:
-
-`form`
-
-**Logging messages removed**
-
-I have 30 odd managers in my instance. I don't care about getting a log each time a pokemon or raid is outside a geofence. I only care when it is. The logging for fork reflects that.
-
+1. Weather boosted condition for Pokémon spawns
+2. Weather boosted stats and condition for raid bosses
+3. Weather change alerts **Must have Monkey MR running to send weather changes to webhook**
+4. EX Raid parks and sponsor gym information avaiable
+5. Removed some logging to stop clogging up console
+6. Team name for eggs and raids taken from webhook, not gym cache
